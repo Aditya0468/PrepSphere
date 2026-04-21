@@ -12,7 +12,7 @@ app.use(cors({
   origin: [
     'http://localhost:5173',  // For local development
     'http://127.0.0.1:5173',
-    'https://prep-sphere-frontend.vercel.app'  // Your production frontend
+  //  'https://prep-sphere-frontend.vercel.app'  // Your production frontend
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
